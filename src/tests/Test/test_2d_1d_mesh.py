@@ -5,14 +5,14 @@
 ###
 
 import sys
-from salome.kernel import salome
+import salome
 import platform
 from os import path
 import shutil
 from MEDLoader import *
 
 salome.salome_init()
-from salome.kernel import salome_notebook
+import salome_notebook
 notebook = salome_notebook.NoteBook()
 
 import tempfile
@@ -50,7 +50,7 @@ print("mesh_file ", mesh_file)
 ### HOMARD component
 ###
 
-from salome.kernel import HOMARD
+import HOMARD
 homard = salome.lcc.FindOrLoadComponent('FactoryServer','HOMARD')
 homard.UpdateStudy()
 #
