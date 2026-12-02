@@ -147,7 +147,7 @@ def saveGeometry( xao_file, name, author="" ):
   """
   Save the geometry in a XAO file
   """
-  from salome.kernel import salome
+  import salome
   from salome.geom import geomBuilder
   geompy = geomBuilder.New()
   error = 0

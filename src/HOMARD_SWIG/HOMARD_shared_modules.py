@@ -31,7 +31,7 @@
 
 print("============== import HOMARD =======================")
 
-from salome.kernel import HOMARD
+import HOMARD
 
 # this function is required
 

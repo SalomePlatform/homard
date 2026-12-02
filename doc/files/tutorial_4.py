@@ -40,9 +40,9 @@ from tutorial_util import creation_dircase
 DIRCASE = creation_dircase(4)
 # ==================================
 #
-from salome.kernel import salome
+import salome
 salome.salome_init()
-from salome.kernel import HOMARD
+import HOMARD
 #
 homard = salome.lcc.FindOrLoadComponent("FactoryServer", "HOMARD")
 homard.UpdateStudy()

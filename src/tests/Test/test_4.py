@@ -25,10 +25,10 @@ import sys
 import numpy as np
 import platform
 
-from salome.kernel import salome
+import salome
 import SHAPERSTUDY
-from salome.kernel import SMESH
-from salome.kernel import HOMARD
+import SMESH
+import HOMARD
 import medcoupling as mc
 import MEDLoader as ml
 
